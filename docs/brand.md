@@ -148,6 +148,15 @@ Label-maker tape for sections ("WRITING", "BUILT BY ME", "TALKS") and content ty
 
 A 1px hairline and plenty of white space. That is the only divider. It comes in two weights: the rule (`rule`, pencil: ink at 45% over the ground) opens a section, heads a table or closes a header; the lighter hairline (`border`) separates the rows inside it. Full ink is too loud for a line that repeats down a page, and the rule must stay darker than the hairline so a section still reads apart from a row. Slides keep the rule in full ink: a projector washes out pencil, and projection needs the contrast. The git graph lives in the mark; it is not a decoration. The one exception is the slide progress bar (see Slides), where the graph has a job.
 
+## Clarity
+
+The brand stays quiet so the content can be read. Four rules hold on every surface, a page, a slide or a card:
+
+- **Labels say what they hold.** Headings and labels in plain words, the most telling word first. No codes, no clever titles.
+- **A state is a word beside its subject.** "Since 2026", "closed": said once, next to the thing it describes, never repeated on every row and never explained in a legend.
+- **Space groups before boxes.** Tight inside a group, wide between groups. A frame only when space alone does not read as one.
+- **Three levels of emphasis, at most.** Section, group, item. A fourth thing that wants weight takes it from one of the three.
+
 ## Drawings
 
 Illustrations (blog covers, slide diagrams, page drawings) are monoline line art in ink on the paper ground, drawn with the mark's stroke rules: round caps and joins, one stroke weight per drawing, and exactly one red detail. Light ground only: no dark scenes, no glow, no photographs.
