@@ -135,4 +135,6 @@ Small radii: 3px for the tape and small controls, 6px for cards and code blocks.
 - Do use one marker per page. Don't stack tapes or tilt them all the same way.
 - Do write copy in English, in the first person, plainly. Don't use em dashes.
 - Don't add kanji, kana or any decorative script. The brand once had them; nobody here can read them.
+- Do label things in plain words and put a status beside what it describes, once. Don't explain a view with a legend.
+- Do group with whitespace before frames, and keep a view to three levels of emphasis.
 - Don't add colours, gradients, shadows or glow. If something needs emphasis, it gets the marker or nothing.
