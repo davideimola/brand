@@ -104,9 +104,30 @@ const html = prepareDrawSvg(svg, ["#C91F37", "#E0475C"], "#F7F5F0");
 // to draw it all, or on its <g data-step> groups to draw one step at a time.
 ```
 
+A drawing can be built as an object, from three.js geometry (`three` is an optional peer dependency, needed only here). The same scene gives an SVG, for a cover or a slide, and a live 3D object:
+
+```js
+import * as THREE from "three";
+import { createSvgPen, drawCover, toSvg } from "@davideimola/brand/objects";
+import tokens from "@davideimola/brand/tokens.json" with { type: "json" };
+
+function crate(pen) {
+  const scene = new THREE.Group();
+  scene.rotation.set(0.35, -0.6, 0);
+  pen.solid(scene, new THREE.BoxGeometry(120, 80, 80));
+  pen.solid(scene, new THREE.BoxGeometry(30, 20, 30).translate(0, 50, 0), { tone: "red" });
+  return scene;
+}
+
+const { paper, ink, akane } = tokens.color.palette;
+const svg = toSvg(drawCover(crate(createSvgPen())), { paper, ink, red: akane });
+```
+
+`drawCover` centres the scene on 1600x900, inside the part social previews keep. The result works with `prepareDrawSvg`. Runs in Node, so a deck or a site can draw at build time and ship no three.js. To show the scene live, pass `createPen` from `@davideimola/brand/objects/live` instead, on its `createStage`.
+
 ## Change it
 
-Edit `tokens/tokens.json`, `src/geometry.mjs`, `src/draw.*` or `src/design.md`, then:
+Edit `tokens/tokens.json`, `src/geometry.mjs`, `src/draw.*`, `src/objects*` or `src/design.md`, then:
 
 ```sh
 pnpm install

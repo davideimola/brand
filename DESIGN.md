@@ -119,7 +119,7 @@ A 1px hairline and plenty of white space are the only dividers. No boxes around 
 
 ## Shapes
 
-Small radii: 3px for the tape and small controls, 6px for cards and code blocks. Drawings are monoline line art in ink, with round caps and joins and exactly one red detail.
+Small radii: 3px for the tape and small controls, 6px for cards and code blocks. Drawings are monoline line art in ink, with round caps and joins and exactly one red detail. Things are drawn as solid objects seen from slightly above: paper faces, one ink line for every edge, no shading.
 
 ## Components
 

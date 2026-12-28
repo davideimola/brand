@@ -161,9 +161,13 @@ The brand stays quiet so the content can be read. Four rules hold on every surfa
 
 Illustrations (blog covers, slide diagrams, page drawings) are monoline line art in ink on the paper ground, drawn with the mark's stroke rules: round caps and joins, one stroke weight per drawing, and exactly one red detail. Light ground only: no dark scenes, no glow, no photographs.
 
+Things are drawn as objects: solid, seen from slightly above and a little to the side, with paper faces and one ink line for every edge and outline. The line never gets thinner with distance, there is no shading, and what stands in front hides what is behind. A drawing shows one scene a reader can name (a locked door, a jar, a key), not an abstract shape.
+
 - **In motion:** a drawing may draw itself once (about 1.2s): the ink lines trace in together, the ink fills fade in as they finish, and the red detail lands last, like a signature. Never looping.
 - **In steps:** a diagram on a slide may draw one part per click, the red detail on the part that carries the point.
 - Reduced motion shows each part at once when it is due; print and no-JavaScript show it drawn.
+- **Live:** on the site, an object may become a real one after it has drawn itself: it turns, follows the pointer, is picked up. It must look the same as its drawing at rest, and render nothing while nothing moves. Where several objects stand together, none is red until one is picked: the red one is the one in your hand.
+- `@davideimola/brand/objects` builds these drawings from three.js geometry and writes them as SVG; `@davideimola/brand/objects/live` shows the same scene live.
 - `prepareDrawSvg` and `draw.css` (`@davideimola/brand/draw`) implement this; each consumer wraps them in its own component.
 
 ## Photography
