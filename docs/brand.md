@@ -109,7 +109,7 @@ Two inks on a light ground, plus a night theme. Exact values in `tokens/tokens.j
 
 **The red rule.** Red belongs to the knot and the marker, nothing else. No red buttons, no red tape, no red backgrounds, no red links at rest. A link may turn red on hover. In code, keywords may be red: code is the one place where colour carries meaning instead of identity.
 
-Light is the default everywhere. Dark is a full theme for the site (system preference or toggle). Slides and print are always light.
+Light is the default everywhere, and the site opens light whatever the system prefers. Dark is a full theme there, for the visitor who picks it with the toggle. Slides and print are always light.
 
 ## Typography
 
