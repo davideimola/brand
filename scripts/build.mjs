@@ -213,11 +213,15 @@ ${readFileSync(join(ROOT, "src/design.md"), "utf8")}`;
 
 out("DESIGN.md", designMd);
 
-// The drawing module ships as written: pure, no tokens to resolve.
+// The drawing modules ship as written: no tokens to resolve.
 for (const [from, to] of [
   ["src/draw.mjs", "dist/draw.mjs"],
   ["src/draw.d.mts", "dist/draw.d.mts"],
   ["src/draw.css", "dist/css/draw.css"],
+  ["src/objects.mjs", "dist/objects.mjs"],
+  ["src/objects.d.mts", "dist/objects.d.mts"],
+  ["src/objects-live.mjs", "dist/objects-live.mjs"],
+  ["src/objects-live.d.mts", "dist/objects-live.d.mts"],
 ]) {
   out(to, readFileSync(join(ROOT, from), "utf8"));
 }
